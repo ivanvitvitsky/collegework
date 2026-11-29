@@ -1,3 +1,58 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* Популярные свойства для позиционирования */
+/* Отступы (внутренние и внешние) */
+
+/* Работа со шрифтами */
+header {
+	font-family: Georgia, 'Times New Roman', Arial, Helvetica, sans-serif;
+	font-size: 50px;
+	text-align: center;
+}
+
+
 # 1. HTML: Введение
 
 HTML - язык гипертекстовой разметки (HyperText MarkUp Language). Описывает структуру и сематику(логику) web-страницы.
@@ -266,3 +321,68 @@ body header ul li:nth-child(2) {
 Имя модификатора отделяется от имени блока или элемента одним подчеркиванием (_).
 Значение модификатора отедляется от имени модификатора одним подчеркиванием (_).
 Значение булевых модификаторов в имени не указывается.
+
+
+## Советы:
+1) Работайте с гибкими блоками (flexbox/grid)
+2) Не делайте кликабельный <div>, если подходит <button>
+3) Старайтесь соблюдать сематику (логику тегов)
+4) Не забывайте про атрибут alt у <img>
+5) Не оставляйте битые ссылки
+6) У поля формы должен быть <label>
+7) Старайтесь именовать классы понятным образом(БЭМ-нотация)
+8) Старайтесь избегать Абсолютного позиционирования(position:absolute)
+9) Не старайтесь верстать из головы, лучше возьмите готовый дизайн-макет
+10) Не забывайте обнулить стили (reset CSS)
+
+
+# Figma
+Figma - наш полезный инструмент для рабты с графикой
+Научиться работать с FIGMA
+
+1. Вариант вёрстки - абсолютное позиционирование:
+
+.circle {
+    position: abosule;
+    top: 22px;
+    left: 202px;
+    z-index: 0;
+}
+.rectangle {
+    position: absolute;
+    top: 14px;
+    left: 11px;
+    z-index: 1;
+}
+.vector {
+    position: absoule;
+    top: 358px;
+    left: 141px;
+}
+
+
+Минусы:
+- Много кода, отвязка элементов друг от друга(потеря адаптивности).
+Плюсы:
++ Точное позиционирование относительно начала холста
++ Позволяет легко 
+
+# FLEXBOX
+1)dispaly: flex - Превращает HTML-элемент во флекс-контейнер(родитель), а все его прямые дочерние элементы - во флекс-элементы. Флекс-контейнер и флекс-элементы становится гибкими (способные адаптироваться под ширину экрана). + Дочерними элементами становится проце управлять через родителя.
+
+2)flex-direction: row/column/row-reverse/column-revers/column-revers
+Определяет направление главной оси для дочерних элементов (необязательное свойство)
+
+3)justify-content: flex-start (по умолчанию) - по левому краю
+flex-end - дочерние блоки прилипают по правому краю
+center - дочерние блоки находятся чётко по центру экрана
+space-between - первый и последние дочерние блоки прилипают к краям экрана, а между всеми остальными одинаковое расстояние
+space-around - пустое пространство перед первым и после послденего элементов равно половине пространства между двумя соседними элементами
+space-evenly - флексы распредлеятся так, что расстояние между любыми 2 соседними элементами, а также перед первым и после последнего, было одинаковым.
+4)gap: 50px
+gap - это конкретное расстояние между дочерними элементами
+5)align-items
+Выравнивание дочерних элементов по вертикали (сверху вниз)
+flex-start (по умолчанию) верхний левый край
+flex-end - нижний левый край
+center - выравнивание по центру
