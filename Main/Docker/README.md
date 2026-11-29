@@ -1,6 +1,6 @@
 # Docker
 
-![Admirer](Adminer/README.md)
+![Adminer](Adminer/README.md)
 
 ![Apache](Apache/README.md)
 
