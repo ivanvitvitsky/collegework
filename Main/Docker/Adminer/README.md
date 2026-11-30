@@ -20,7 +20,7 @@ docker run -d `
   -p 8084:8080 `
   adminer:latest
 ```
-![2](1.png)
+![1](1.png)
 
 
 Запустите **Adminer** в **Git-Bash/Linux/WSL 2.0/Mac**
