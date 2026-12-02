@@ -18,7 +18,7 @@
 docker version
 ```
 
-![1](1.png)
+![alt text](image.png)
 
 > Готовые образы берутся из сторонних источников: **Docker Hub** или другие
 
@@ -48,7 +48,7 @@ docker container prune $(docker ps -q)
 ```shell
 docker ps -a
 ```
-![2](2.png)
+![alt text](image-1.png)
 
 - Опционально можно удалить ненужные образы. Показать текущие образы:
 ```shell
@@ -76,8 +76,7 @@ docker rmi $(docker images -q)
 ```shell
 docker search nginx
 ```
-![Скрин вывода поиска по слову nginx](3.png)
-
+![alt text](image-2.png)
 Так же готовый образ можно искать в **Docker Desktop**
 
 Получить, создать и запустить Nginx
@@ -92,7 +91,7 @@ docker run -d --name my-nginx -p 80:80 nginx
 docker ps -a
 ```
 
-![Тут нужен скриншот](4.png)
+
 
 Показать загруженный на ваш компьютер образ
 ```shell
@@ -106,7 +105,7 @@ docker images
 curl http://localhost/
 ```
 
-![Скрин вывода curl](5.png)
+![alt text](image-3.png)(5.png)
 
 Способ 2 - [открыть http://localhost/ адрес в браузере](http://localhost/)
 
@@ -147,7 +146,7 @@ docker stop my-nginx
 docker rm my-nginx
 ```
 
-![Тут нужен скриншот вывода]()
+
 
 Если нужно создать ещё один контейнер из этого образа, то:
 ```shell
@@ -170,7 +169,7 @@ docker images
 docker rmi id_образа
 ```
 
-![Скрин состояния docker images](img/rm_image.png)
+
 
 ### 4. Проверить работу контейнера
 
@@ -217,7 +216,7 @@ docker inspect my-nginx
 docker stats
 ```
 
-![7](7.png)
+![alt text](image-4.png)
 
 > Выйти из мониторинга контейнеров можно по `Ctrl+C`
 
@@ -232,7 +231,7 @@ docker logs -f my-nginx
 ```
 > Выйти из логов в режиме ожидания можно по `Ctrl+C`
 
-![8](8.png)
+![alt text](image-5.png)
 
 #### Управление контейнером
 
@@ -272,13 +271,13 @@ docker exec -it my-nginx sh
 ```shell
 uname -a
 ```
-![9](9.png)
+![alt text](image-6.png)
 
 Получить больше информации об ОС контейнера
 ```shell
 cat /etc/os-release
 ```
-![10](10.png)
+![alt text](image-7.png)
 
 Установить **Fastfetch**
 ```shell
@@ -289,7 +288,7 @@ apt update && apt install -y fastfetch
 ```shell
 fastfetch
 ```
-![Вывод команды fastfetch](11.png)
+![alt text](image-8.png)
 
 Можно установить ещё несколько приложений внутри Docker-контейнера:
 ```shell
@@ -309,7 +308,7 @@ htop
 cmatrix
 ```
 
-![Скрин вывода cmatrix](13.png)
+![alt text](image-9.png)
 
 > Выйти из `cmatrix` можно по **Q**
 
