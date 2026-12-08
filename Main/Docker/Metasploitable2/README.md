@@ -59,14 +59,15 @@ docker builder prune -a
 docker pull tleemcjr/metasploitable2
 ```
 
-![alt text](image.png)
+![alt text](image-3.png)
 
 Cоздать и запустить контейнер, войти в него:
 ```shell
 docker run --name metasploitable2 -it tleemcjr/metasploitable2:latest sh -c "/bin/services.sh && bash"
 ```
 
-![alt text](image-2.png)
+
+![alt text](image-1.png)
 
 ### 3. Управление контейнером и его образом
 
