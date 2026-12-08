@@ -52,10 +52,10 @@ docker builder prune -a
 docker run -d -p 158:80 --name speedtest-server adolfintel/speedtest
 ```
 
-![alt text](image.png)
+![alt text](image-2.png)
 
 [Открыть в браузере http://localhost:158/](http://localhost:158/)
 
-![alt text](image-1.png)
+![alt text](image-3.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**

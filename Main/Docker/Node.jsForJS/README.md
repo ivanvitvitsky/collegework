@@ -73,6 +73,4 @@ console.log('Hello from Docker!');
 docker run --rm node:alpine node -e "console.log('Hello')"
 ```
 
-![alt text](image-2.png)
-
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
