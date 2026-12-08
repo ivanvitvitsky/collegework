@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="620" viewBox="0 0 980 620">
+<rect width="980" height="620" fill="#080a0d"/>
+<style>
+.w0{fill:none;stroke:#aab1ba;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.w1{fill:none;stroke:#22d366;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.gate{fill:#080a0d;stroke:#d9dde2;stroke-width:3}
+.label{font-family:Arial,sans-serif;fill:#edf0f3;font-size:20px}
+.small{font-family:Arial,sans-serif;fill:#c5cbd2;font-size:16px}
+.state{font-family:Arial,sans-serif;fill:#c5cbd2;font-size:13px}
+</style>
+<g class="label"><text x="23" y="123">X</text><text x="23" y="253">Y</text><text x="23" y="353">Z</text><text x="23" y="463">X</text><text x="23" y="553">Y</text><text x="273" y="553">Z</text></g>
+<g class="state"><text x="25" y="142">L</text><text x="25" y="272">L</text><text x="25" y="372">L</text><text x="25" y="482">L</text><text x="25" y="572">L</text><text x="275" y="572">L</text></g>
+<g class="w0">
+<path d="M50 116 H160"/>
+<path d="M50 246 H80 V231 H240"/>
+<path d="M50 346 H100 V299 H240"/>
+<path d="M300 265 H400 V196 H460"/>
+<path d="M50 456 H80 V431 H340"/>
+<path d="M300 546 H410 V520 H570 V499 H610"/>
+<path d="M536 160 H700 V276 H760"/>
+</g>
+<g class="w1">
+<path d="M208 116 H260 V124 H460"/>
+<path d="M208 546 H270 V499 H340"/>
+<path d="M400 465 H500 V431 H610"/>
+<path d="M670 465 H730 V344 H760"/>
+<path d="M820 310 H920"/>
+</g>
+<path class="gate" d="M160 96 L160 136 L194 116 Z"/><circle cx="201" cy="116" r="7" fill="#080a0d" stroke="#d9dde2" stroke-width="3"/>
+<path class="gate" d="M240 231 Q272 235 300 265 Q272 295 240 299 Q259 265 240 231 Z"/>
+<path class="gate" d="M460 124 H500 A36 36 0 0 1 500 196 H460 Z"/>
+<path class="gate" d="M160 526 L160 566 L194 546 Z"/><circle cx="201" cy="546" r="7" fill="#080a0d" stroke="#d9dde2" stroke-width="3"/>
+<path class="gate" d="M340 431 Q372 435 400 465 Q372 495 340 499 Q359 465 340 431 Z"/>
+<path class="gate" d="M610 431 Q642 435 670 465 Q642 495 610 499 Q629 465 610 431 Z"/>
+<path class="gate" d="M760 276 Q792 280 820 310 Q792 340 760 344 Q779 310 760 276 Z"/>
+<g class="small" text-anchor="middle"><text x="270" y="326">Y ∨ Z</text><text x="500" y="228">P = ¬X ∧ (Y ∨ Z)</text><text x="370" y="525">X ∨ ¬Y</text><text x="640" y="525">Q = (X ∨ ¬Y) ∨ Z</text></g>
+<text class="label" x="924" y="307">F</text>
+</svg>
