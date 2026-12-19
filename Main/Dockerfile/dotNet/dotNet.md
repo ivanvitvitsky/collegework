@@ -81,12 +81,18 @@ ENTRYPOINT ["dotnet", "MyApp.dll"]
 ```shell
 docker build -t myapp .
 ```
+
+![alt text](image.png)
+
 > Флаг `-t` задает имя образа
 
 ### 6. Запуск проекта
 ```shell
 docker run -d -p 8081:80 --name myapp myapp
 ```
+
+![alt text](image-1.png)
+
 Описание команды:
 - `-d` — фоновый режим.
 - `-p` 8081:80 — порт хоста 8081 → порт контейнера 80.

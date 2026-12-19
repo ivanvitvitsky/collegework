@@ -93,6 +93,9 @@ if __name__ == '__main__':
 ```shell
 docker build -t my-flask-app .
 ```
+
+![alt text](image.png)
+
 > Флаг `-t` задает имя образа
 
 ### 6. Создание и запуск контейнера
@@ -100,9 +103,13 @@ docker build -t my-flask-app .
 docker run -d --name my-running-app -p 8082:5000 my-flask-app
 ```
 
+![alt text](image-1.png)
+
 ### 7. Проверка работы
 
 [Откройте браузер и перейдите по адресу http://localhost:8082](http://localhost:8082)
+
+![alt text](image-2.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 

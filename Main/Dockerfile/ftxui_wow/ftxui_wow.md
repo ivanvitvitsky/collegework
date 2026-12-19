@@ -113,12 +113,18 @@ CMD ["ftxui_wow"]
 ```shell
 docker build -t ftxui-wow .
 ```
+
+![alt text](image.png)
+
 > Флаг `-t` задает имя образа
 
 Создание и запуск контейнера
 ```shell
 docker run -it --rm ftxui-wow
 ```
+
+![alt text](image-1.png)
+
 чтобы закрыть приложение, выполните `Ctrl+C`
 
 ### 6. Войти в контейнер для исследования
@@ -129,6 +135,9 @@ docker run -it --entrypoint bash ftxui-wow
 ```shell
 exit
 ```
+
+![alt text](image-2.png)
+
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 

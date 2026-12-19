@@ -89,6 +89,9 @@ CMD ["./build/fltk_demo"]
 ```shell
 docker build -t fltk-demo .
 ```
+
+![alt text](image.png)
+
 Создание и запуск контейнера в **Linux/WSL 2.0/Mac**
 ```shell
 xhost +local:docker
@@ -98,10 +101,15 @@ docker run -it --rm \
   fltk-demo
 ```
 
+![alt text](image-1.png)
+
 ### 6. Войти в контейнер для исследования
 ```shell
 docker run -it --entrypoint bash fltk-demo
 ```
+
+![alt text](image-2.png)
+
 выйти из контейнера:
 ```shell
 exit

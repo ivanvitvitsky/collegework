@@ -54,6 +54,8 @@ CMD ["hello"]
 docker build -t cpp-hello .
 ```
 
+![alt text](image.png)
+
 Сборка выполнит компиляцию в первом этапе и затем создаст минимальный образ на основе Alpine Linux.
 
 ### 4. Запуск контейнера
@@ -61,6 +63,8 @@ docker build -t cpp-hello .
 ```shell
 docker run --rm cpp-hello
 ```
+
+![alt text](image-1.png)
 
 ### 5. Войти в контейнер для исследования
 ```shell
@@ -70,6 +74,8 @@ docker run -it --entrypoint sh cpp-hello
 ```shell
 exit
 ```
+
+![alt text](image-2.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 

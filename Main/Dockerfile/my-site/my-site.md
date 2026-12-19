@@ -49,12 +49,18 @@ EXPOSE 80
 ```shell
 docker build -t my-site .
 ```
+
+![alt text](image-1.png)
+
 > Флаг `-t` задает имя образа
 
 Создание и запуск контейнера:
 ```shell
 docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-site
 ```
+
+
+
 Пояснение:
 * `-v "$(pwd)":/usr/share/nginx/html` — монтирует вашу текущую папку (где лежит `index.html`) в директорию, откуда **Nginx** берёт файлы.
 * `$(pwd)` в **Linux/macOS/Git Bash**; в **PowerShell** используйте `${PWD}`.
@@ -63,7 +69,7 @@ docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-sit
 
 [Откройте в браузере http://localhost:8081 для проверки](http://localhost:8081)
 
-![Скрин работы приложения в браузере](/content/Docker/Dockerfile/img/nginx.png)
+![alt text](image.png)
 
 Для изменения содержимого веб-страницы просто отредактируйте локальный `index.html` и обновите веб-страницу в браузере без перезапуска Docker-контейнера.
 

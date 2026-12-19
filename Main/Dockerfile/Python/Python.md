@@ -41,12 +41,17 @@ print("Hello from Python in Docker! 🐍")
 ```shell
 docker build -t my-python-app .
 ```
+
+![alt text](image.png)
+
 > Флаг `-t` задает имя образа
 
 Создание и запуск контейнера:
 ```shell
 docker run --rm my-python-app
 ```
+
+![alt text](image-1.png)
 
 > Флаг `--rm` автоматически удаляет контейнер после остановки
 
