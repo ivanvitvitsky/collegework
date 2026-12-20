@@ -1,10 +1,10 @@
-# Всем привет!
+# Hi everyone!!!
 
 - Меня зовут Иван 👋
 - Стеки: Windows
 - Только начинаю программировать
 
-## Навигация
+## Navigation
 
 - [Основы редактирования текста](/Main/text.md)
 - [Markdown](/Main/markdown.md)
@@ -15,11 +15,16 @@
 - [Git](/Main/Git.md)
 - [Docker](/Main/docker.md)
 
-## Преподаватель
+## Homeworks Letunov
+
+- [1](/homeworks/homework1/variant-4.md)
+- [2](/homeworks/)
+
+## Teachers
 
 - [Repository_teacher's](https://gitflic.ru/project/rurewa/mfua)
 
-## сайты
+## Sites
 
 - [CinemaHere](https://github.com/maxnikolaev09-netizen/CinemaHere) - командая работа
 - [Мой сайт](https://github.com/ivanvitvitsky/site)
