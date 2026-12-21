@@ -17,12 +17,13 @@ cpp-ftxui/
 ```
 
 В каталоге для Docker-проектов создать одной bash-командой всю структуру для нового приложения:
-```shell
+```hells
 mkdir -p cpp-ftxui && touch cpp-ftxui/Dockerfile cpp-ftxui/main.cpp cpp-ftxui/CMakeLists.txt && cd cpp-ftxui
 ```
 
 ### 2. Содержимое файла `main.cpp` (приложения с меню)
 ```cpp
+
 #include <functional>
 #include <iostream>
 #include <string>
@@ -117,7 +118,7 @@ docker build -t ftxui-demo .
 ```shell
 docker run -it --rm ftxui-demo
 ```
-
+![alt text](image.png)
 ### 6. Войти в контейнер для исследования
 ```shell
 docker run -it --entrypoint bash ftxui-demo
@@ -126,7 +127,7 @@ docker run -it --entrypoint bash ftxui-demo
 ```shell
 exit
 ```
-
+![alt text](image-1.png)
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
 > Если вы обнаружили ошибку в этом тексте - сообщите пожалуйста автору!

@@ -18,7 +18,7 @@
 ## Homeworks Letunov
 
 - [1](/homeworks/homework1/variant-4.md)
-- [2](/homeworks/)
+- [2](/homeworks/homework2/README.md)
 
 ## Teachers
 
